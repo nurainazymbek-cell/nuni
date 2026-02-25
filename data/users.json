@@ -1,0 +1,14 @@
+[
+  {
+    "id": "3d38b55f-7b3c-4963-8d62-e1d7a3618b89",
+    "name": "Test User",
+    "email": "test_1770996802@example.com",
+    "passwordHash": "$2b$10$i/fWkUUCrtzPCIiTkGZtQOPu5m3RCREinDepXN5A7milH/uw8RP8C"
+  },
+  {
+    "id": "aeb16592-5048-4b1b-9d0b-0e7d368ef182",
+    "name": "nuruu",
+    "email": "nurainazymbek@gmail.com",
+    "passwordHash": "$2b$10$UfEMwSsEGjcvylNUl7ybdu72Fgf0jfJsf4yUVTfunm1o3XqmO2dq6"
+  }
+]
